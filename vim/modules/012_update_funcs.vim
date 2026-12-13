@@ -28,5 +28,5 @@ function! UpdateAllPlugins()
   echom 'Plugin updates complete!'
 endfunction
 
-call UpdateAllPlugins()
+" call UpdateAllPlugins()
 
